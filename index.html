@@ -85,10 +85,14 @@
     .principle strong { display: block; font-size: .9rem; }
     .principle small { color: var(--muted); font-size: .82rem; }
     .project-panel { position: relative; overflow: hidden; padding: 36px; border: 1px solid rgba(131,239,194,.25); border-radius: var(--radius); background: linear-gradient(125deg, rgba(20,44,51,.96), rgba(13,32,38,.92)); }
-    .project-panel::after { content: "LAB / 00"; position: absolute; right: 27px; top: 25px; color: rgba(131,239,194,.45); font: 700 .7rem ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; }
+    .project-panel::after { content: "LAB / 01"; position: absolute; right: 27px; top: 25px; color: rgba(131,239,194,.45); font: 700 .7rem ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; }
     .project-panel-inner { max-width: 760px; }
     .project-panel h3 { max-width: 620px; margin: 12px 0 10px; font-size: clamp(1.3rem, 3vw, 1.8rem); letter-spacing: -.035em; line-height: 1.25; }
     .project-panel p { max-width: 720px; margin: 0; color: var(--muted); }
+    .project-topology { display: block; width: 100%; max-width: 660px; margin: 23px 0 20px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+    .project-panel .project-status { margin-top: 16px; padding: 12px 14px; border-left: 2px solid var(--mint); background: rgba(255,255,255,.035); font-size: .84rem; }
+    .project-status strong { color: var(--ink); }
+    .project-links { margin-top: 20px; }
     .project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 23px; }
     .tag { padding: 6px 9px; border: 1px solid var(--line); border-radius: 5px; color: #b6ccca; font: 600 .72rem ui-monospace, SFMono-Regular, Menlo, monospace; }
     .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -223,13 +227,21 @@
 
     <section class="section" id="projets">
       <div class="wrap">
-        <div class="section-heading"><div><p class="section-kicker">02 / Projets</p><h2>Études de cas & réalisations.</h2></div><p class="heading-note">Des projets documentés viendront illustrer ma démarche, mes choix techniques et les résultats obtenus.</p></div>
+        <div class="section-heading"><div><p class="section-kicker">02 / Projets</p><h2>Études de cas & réalisations.</h2></div><p class="heading-note">Un premier laboratoire CCNA est disponible : architecture et configurations exemples, avec une validation EVE-NG encore à documenter.</p></div>
         <article class="project-panel">
           <div class="project-panel-inner">
-            <p class="section-kicker">Portfolio technique · Mise à jour à venir</p>
-            <h3>Cette section accueillera mes projets sélectionnés.</h3>
-            <p>Je prépare des fiches de projet détaillées plutôt qu’une simple liste : contexte et objectif, architecture, outils, étapes de configuration, enjeux de sécurité, résultats et enseignements. Les projets apparaîtront ici dès qu’ils seront prêts à être présentés.</p>
-            <div class="project-tags"><span class="tag">Architecture</span><span class="tag">Configuration</span><span class="tag">Dépannage</span><span class="tag">Sécurité</span><span class="tag">Documentation</span></div>
+            <p class="section-kicker">Projet 01 · Lab CCNA · EVE-NG</p>
+            <h3>Réseau de campus multi-bâtiments — Lycée Horizon</h3>
+            <p>Scénario pédagogique pour un établissement fictif : segmentation en VLAN, trunks 802.1Q, routage inter-VLAN, adresse WAN par DHCP et NAT/PAT vers un ISP simulé. Le dépôt rassemble la topologie, les décisions d’architecture et des exemples génériques de configuration IOS.</p>
+            <a href="https://raw.githubusercontent.com/ridomoussar/ccna-lycee-horizon-eve-ng/main/images/topologie-lycee-horizon.png" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la topologie complète du lab Lycée Horizon">
+              <img class="project-topology" src="https://raw.githubusercontent.com/ridomoussar/ccna-lycee-horizon-eve-ng/main/images/topologie-lycee-horizon.png" alt="Topologie logique du réseau de campus fictif Lycée Horizon" loading="lazy">
+            </a>
+            <p class="project-status"><strong>État de validation :</strong> les configurations initiales, le NAT sur R1-LYCEE et le DHCP WAN sur R1-ISP sont indiqués comme réalisés. Les tests de bout en bout et les preuves de lab restent à ajouter.</p>
+            <div class="project-tags"><span class="tag">EVE-NG</span><span class="tag">CCNA</span><span class="tag">Cisco IOS</span><span class="tag">VLAN / 802.1Q</span><span class="tag">Routage inter-VLAN</span><span class="tag">DHCP</span><span class="tag">NAT/PAT</span></div>
+            <div class="hero-actions project-links">
+              <a class="button primary" href="https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng" target="_blank" rel="noopener noreferrer">Consulter le dépôt <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="button quiet" href="https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer">Architecture <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
       </div>
