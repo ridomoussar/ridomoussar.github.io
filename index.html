@@ -186,7 +186,7 @@
             <a class="button primary" href="#projets">Voir les projets <span class="arrow" aria-hidden="true">↓</span></a>
             <a class="button quiet" href="https://www.linkedin.com/in/ridouane-m-r/" target="_blank" rel="noopener noreferrer">Profil LinkedIn <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
-          <div class="focusline"><span>Infrastructure</span><span>Routage & switching</span><span>Security fundamentals</span></div>
+          <div class="focusline"><span>Infrastructure</span><span>Routage & commutation</span><span>Fondamentaux cybersécurité</span></div>
         </div>
         <div class="diagram" aria-label="Illustration schématique d’une infrastructure réseau">
           <svg class="topology" viewBox="0 0 440 330" role="img" aria-labelledby="diagram-title">
@@ -227,19 +227,20 @@
 
     <section class="section" id="projets">
       <div class="wrap">
-        <div class="section-heading"><div><p class="section-kicker">02 / Projets</p><h2>Études de cas & réalisations.</h2></div><p class="heading-note">Un premier laboratoire CCNA est disponible : architecture et configurations exemples, avec une validation EVE-NG encore à documenter.</p></div>
+        <div class="section-heading"><div><p class="section-kicker">02 / Projets</p><h2>Études de cas & réalisations.</h2></div><p class="heading-note">Un premier laboratoire CCNA est documenté : architecture, résultats EVE-NG et preuves nettoyées. D’autres études de cas suivront.</p></div>
         <article class="project-panel">
           <div class="project-panel-inner">
             <p class="section-kicker">Projet 01 · Lab CCNA · EVE-NG</p>
             <h3>Réseau de campus multi-bâtiments — Lycée Horizon</h3>
-            <p>Scénario pédagogique pour un établissement fictif : segmentation en VLAN, trunks 802.1Q, routage inter-VLAN, adresse WAN par DHCP et NAT/PAT vers un ISP simulé. Le dépôt rassemble la topologie, les décisions d’architecture et des exemples génériques de configuration IOS.</p>
+            <p>Scénario pédagogique pour un établissement fictif : segmentation en VLAN, trunks 802.1Q, routage inter-VLAN, DHCP, NAT/PAT et contrôles ACL vers un ISP simulé. Le dépôt rassemble la topologie EVE-NG, l’architecture, des modèles IOS génériques et des preuves nettoyées.</p>
             <a href="https://raw.githubusercontent.com/ridomoussar/ccna-lycee-horizon-eve-ng/main/images/topologie-lycee-horizon.png" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la topologie complète du lab Lycée Horizon">
-              <img class="project-topology" src="https://raw.githubusercontent.com/ridomoussar/ccna-lycee-horizon-eve-ng/main/images/topologie-lycee-horizon.png" alt="Topologie logique du réseau de campus fictif Lycée Horizon" loading="lazy">
+              <img class="project-topology" src="https://raw.githubusercontent.com/ridomoussar/ccna-lycee-horizon-eve-ng/main/images/topologie-lycee-horizon.png" alt="Capture originale de la topologie EVE-NG du scénario fictif Lycée Horizon" loading="lazy">
             </a>
-            <p class="project-status"><strong>État de validation :</strong> les configurations initiales, le NAT sur R1-LYCEE et le DHCP WAN sur R1-ISP sont indiqués comme réalisés. Les tests de bout en bout et les preuves de lab restent à ajouter.</p>
-            <div class="project-tags"><span class="tag">EVE-NG</span><span class="tag">CCNA</span><span class="tag">Cisco IOS</span><span class="tag">VLAN / 802.1Q</span><span class="tag">Routage inter-VLAN</span><span class="tag">DHCP</span><span class="tag">NAT/PAT</span></div>
+            <p class="project-status"><strong>Tests documentés :</strong> Student-A reçoit 5/5 réponses de l’enseignant (`10.10.20.51`), du serveur (`10.10.40.10`) et de la cible ICMP simulée (`203.0.113.100`) ; le flux vers le VLAN 10 est refusé. La matrice détaille aussi les trunks, DHCP, NAT/PAT, les limites de couverture et la règle ACL finale, plus large que les flux testés.</p>
+            <div class="project-tags"><span class="tag">EVE-NG</span><span class="tag">CCNA</span><span class="tag">Cisco IOS</span><span class="tag">VLAN / 802.1Q</span><span class="tag">Routage inter-VLAN</span><span class="tag">ACL</span><span class="tag">STP</span><span class="tag">DHCP</span><span class="tag">NAT/PAT</span></div>
             <div class="hero-actions project-links">
               <a class="button primary" href="https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng" target="_blank" rel="noopener noreferrer">Consulter le dépôt <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="button quiet" href="https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/tests/validation.md" target="_blank" rel="noopener noreferrer">Résultats de validation <span class="arrow" aria-hidden="true">↗</span></a>
               <a class="button quiet" href="https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer">Architecture <span class="arrow" aria-hidden="true">↗</span></a>
             </div>
           </div>

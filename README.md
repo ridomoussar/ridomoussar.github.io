@@ -44,7 +44,13 @@ Je privilégie une approche méthodique : comprendre l’architecture, tester le
 
 ## Projets
 
-Les projets que je souhaite présenter seront ajoutés au portfolio au fur et à mesure de leur préparation. Chaque étude de cas détaillera le besoin, l’architecture ou la démarche, les outils utilisés, les choix techniques, les résultats et les enseignements. Aucun projet n’est revendiqué ici avant d’être documenté et prêt à être partagé.
+**Projet 01 — Lab CCNA/EVE-NG « Lycée Horizon »** : scénario fictif de réseau de campus couvrant VLAN, trunks, routage inter-VLAN, DHCP, NAT/PAT, STP et ACL. L’étude de cas présente les résultats de tests et leurs limites, avec des preuves nettoyées.
+
+- [Consulter le dépôt du projet](https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng)
+- [Voir la matrice de validation](https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/tests/validation.md)
+- [Lire la synthèse des résultats EVE-NG](https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/tests/results-eve-ng.md)
+
+D’autres études de cas seront ajoutées au portfolio à mesure qu’elles seront documentées et prêtes à être partagées.
 
 ## À propos de ce dépôt
 
