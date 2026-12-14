@@ -50,6 +50,12 @@ Je privilégie une approche méthodique : comprendre l’architecture, tester le
 - [Voir la matrice de validation](https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/tests/validation.md)
 - [Lire la synthèse des résultats EVE-NG](https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/tests/results-eve-ng.md)
 
+**Projet 02 — Réseau segmenté pour une clinique fictive (EVE-NG)** : maquette de réseau en VLAN, trunks 802.1Q, routage inter-VLAN et ACL. Les sorties de test et leurs limites sont documentées; aucun service fictif n’a été implémenté dans le VLAN SOINS.
+
+- [Consulter le dépôt du projet](https://github.com/ridomoussar/ccna-clinique-eve-ng)
+- [Voir la matrice de validation](https://github.com/ridomoussar/ccna-clinique-eve-ng/blob/main/tests/validation.md)
+- [Lire l’architecture et la topologie](https://github.com/ridomoussar/ccna-clinique-eve-ng/blob/main/docs/architecture.md)
+
 D’autres études de cas seront ajoutées au portfolio à mesure qu’elles seront documentées et prêtes à être partagées.
 
 ## À propos de ce dépôt

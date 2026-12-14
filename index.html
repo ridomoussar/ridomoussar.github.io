@@ -86,12 +86,16 @@
     .principle small { color: var(--muted); font-size: .82rem; }
     .project-panel { position: relative; overflow: hidden; padding: 36px; border: 1px solid rgba(131,239,194,.25); border-radius: var(--radius); background: linear-gradient(125deg, rgba(20,44,51,.96), rgba(13,32,38,.92)); }
     .project-panel::after { content: "LAB / 01"; position: absolute; right: 27px; top: 25px; color: rgba(131,239,194,.45); font: 700 .7rem ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; }
+    .project-panel + .project-panel { margin-top: 18px; }
+    .project-panel-02::after { content: "LAB / 02"; }
     .project-panel-inner { max-width: 760px; }
     .project-panel h3 { max-width: 620px; margin: 12px 0 10px; font-size: clamp(1.3rem, 3vw, 1.8rem); letter-spacing: -.035em; line-height: 1.25; }
     .project-panel p { max-width: 720px; margin: 0; color: var(--muted); }
     .project-topology { display: block; width: 100%; max-width: 660px; margin: 23px 0 20px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
     .project-panel .project-status { margin-top: 16px; padding: 12px 14px; border-left: 2px solid var(--mint); background: rgba(255,255,255,.035); font-size: .84rem; }
     .project-status strong { color: var(--ink); }
+    .project-panel .project-status.caveat { border-left-color: #e7b768; }
+    .project-status.caveat strong { color: #f2cc87; }
     .project-links { margin-top: 20px; }
     .project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 23px; }
     .tag { padding: 6px 9px; border: 1px solid var(--line); border-radius: 5px; color: #b6ccca; font: 600 .72rem ui-monospace, SFMono-Regular, Menlo, monospace; }
@@ -227,7 +231,7 @@
 
     <section class="section" id="projets">
       <div class="wrap">
-        <div class="section-heading"><div><p class="section-kicker">02 / Projets</p><h2>Études de cas & réalisations.</h2></div><p class="heading-note">Un premier laboratoire CCNA est documenté : architecture, résultats EVE-NG et preuves nettoyées. D’autres études de cas suivront.</p></div>
+        <div class="section-heading"><div><p class="section-kicker">02 / Projets</p><h2>Études de cas & réalisations.</h2></div><p class="heading-note">Deux laboratoires réseau sont documentés avec leurs résultats, leurs limites et des preuves nettoyées.</p></div>
         <article class="project-panel">
           <div class="project-panel-inner">
             <p class="section-kicker">Projet 01 · Lab CCNA · EVE-NG</p>
@@ -242,6 +246,24 @@
               <a class="button primary" href="https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng" target="_blank" rel="noopener noreferrer">Consulter le dépôt <span class="arrow" aria-hidden="true">↗</span></a>
               <a class="button quiet" href="https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/tests/validation.md" target="_blank" rel="noopener noreferrer">Résultats de validation <span class="arrow" aria-hidden="true">↗</span></a>
               <a class="button quiet" href="https://github.com/ridomoussar/ccna-lycee-horizon-eve-ng/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer">Architecture <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-panel project-panel-02">
+          <div class="project-panel-inner">
+            <p class="section-kicker">Projet 02 · EVE-NG · Segmentation réseau</p>
+            <h3>Réseau segmenté pour une clinique fictive</h3>
+            <p>Maquette pédagogique organisée autour de cinq VLAN — Accueil, Soins, Administration, Serveurs et IoT — avec trunks 802.1Q, routage inter-VLAN, filtrage ACL, relais DHCP et un routeur opérateur simulé.</p>
+            <a href="https://raw.githubusercontent.com/ridomoussar/ccna-clinique-eve-ng/main/images/topo-eve-ng.png" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la capture originale de la topologie EVE-NG du projet clinique">
+              <img class="project-topology" src="https://raw.githubusercontent.com/ridomoussar/ccna-clinique-eve-ng/main/images/topo-eve-ng.png" alt="Capture originale EVE-NG de la topologie du réseau de clinique fictif" loading="lazy">
+            </a>
+            <p class="project-status"><strong>Tests consignés :</strong> les sorties fournies rapportent des baux DHCP et des résolutions DNS depuis plusieurs postes, une réponse HTTP générique depuis Accueil et Administration, ainsi que des rejets ICMP depuis IoT. La cible 198.51.100.100 est une adresse réservée à la documentation, pas une preuve d’accès Internet.</p>
+            <p class="project-status caveat"><strong>Limite explicite :</strong> aucun service fictif n’a été implémenté dans le VLAN SOINS. Les résultats et les limites de validation sont détaillés dans le dépôt.</p>
+            <div class="project-tags"><span class="tag">EVE-NG</span><span class="tag">VLAN / 802.1Q</span><span class="tag">Routage inter-VLAN</span><span class="tag">ACL</span><span class="tag">DHCP / DNS</span><span class="tag">IoT</span></div>
+            <div class="hero-actions project-links">
+              <a class="button primary" href="https://github.com/ridomoussar/ccna-clinique-eve-ng" target="_blank" rel="noopener noreferrer">Consulter le dépôt <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="button quiet" href="https://github.com/ridomoussar/ccna-clinique-eve-ng/blob/main/tests/validation.md" target="_blank" rel="noopener noreferrer">Résultats de validation <span class="arrow" aria-hidden="true">↗</span></a>
+              <a class="button quiet" href="https://github.com/ridomoussar/ccna-clinique-eve-ng/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer">Architecture <span class="arrow" aria-hidden="true">↗</span></a>
             </div>
           </div>
         </article>
